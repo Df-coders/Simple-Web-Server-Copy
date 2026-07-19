@@ -1,0 +1,31 @@
+{
+  "version": 4,
+  "configurePresets": [
+    {
+      "name": "ninja-msvc-x64",
+      "displayName": "Ninja + MSVC + x64-windows",
+      "description": "Use Ninja generator with MSVC toolchain and vcpkg x64-windows triplet",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build-ninja-msvc",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_TOOLCHAIN_FILE": "D:/vcpkg/scripts/buildsystems/vcpkg.cmake",
+        "VCPKG_TARGET_TRIPLET": "x64-windows",
+        "CMAKE_CXX_COMPILER": "D:/Tools/visual_studio_ide/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe"
+      },
+      "environment": {
+        "PATH": "D:/Tools/visual_studio_ide/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64;D:/Windows Kits/10/bin/10.0.26100.0/x64;$penv{PATH}",
+        "INCLUDE": "D:/Tools/visual_studio_ide/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include;D:/Windows Kits/10/include/10.0.26100.0/ucrt;D:/Windows Kits/10/include/10.0.26100.0/shared;D:/Windows Kits/10/include/10.0.26100.0/um;D:/Windows Kits/10/include/10.0.26100.0/winrt;D:/Windows Kits/10/include/10.0.26100.0/cppwinrt",
+        "LIB": "D:/Tools/visual_studio_ide/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/lib/x64;D:/Windows Kits/10/lib/10.0.26100.0/ucrt/x64;D:/Windows Kits/10/lib/10.0.26100.0/um/x64",
+        "LIBPATH": "D:/Tools/visual_studio_ide/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/lib/x64;D:/Windows Kits/10/lib/10.0.26100.0/ucrt/x64;D:/Windows Kits/10/lib/10.0.26100.0/um/x64"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "ninja-msvc-x64",
+      "configurePreset": "ninja-msvc-x64",
+      "displayName": "Build Ninja + MSVC + x64-windows"
+    }
+  ]
+}

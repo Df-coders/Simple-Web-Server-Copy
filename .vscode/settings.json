@@ -1,0 +1,18 @@
+{
+    "cmake.sourceDirectory": "D:/Study/Github/Simple-Web-Server",
+    "cmake.toolchainFile": "D:/vcpkg/scripts/buildsystems/vcpkg.cmake",
+    "cmake.configurePreset": "ninja-msvc-x64",
+    "cmake.buildPreset": "ninja-msvc-x64",
+    "cmake.configureEnvironment": {
+        "PATH": "D:/Tools/visual_studio_ide/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64;D:/Windows Kits/10/bin/10.0.26100.0/x64;${env:PATH}",
+        "INCLUDE": "D:/Tools/visual_studio_ide/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include;D:/Windows Kits/10/include/10.0.26100.0/ucrt;D:/Windows Kits/10/include/10.0.26100.0/shared;D:/Windows Kits/10/include/10.0.26100.0/um;D:/Windows Kits/10/include/10.0.26100.0/winrt;D:/Windows Kits/10/include/10.0.26100.0/cppwinrt",
+        "LIB": "D:/Tools/visual_studio_ide/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/lib/x64;D:/Windows Kits/10/lib/10.0.26100.0/ucrt/x64;D:/Windows Kits/10/lib/10.0.26100.0/um/x64",
+        "LIBPATH": "D:/Tools/visual_studio_ide/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/lib/x64;D:/Windows Kits/10/lib/10.0.26100.0/ucrt/x64;D:/Windows Kits/10/lib/10.0.26100.0/um/x64"
+    },
+    "cmake.buildEnvironment": {
+        "PATH": "D:/Tools/visual_studio_ide/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64;D:/Windows Kits/10/bin/10.0.26100.0/x64;${env:PATH}",
+        "INCLUDE": "D:/Tools/visual_studio_ide/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/include;D:/Windows Kits/10/include/10.0.26100.0/ucrt;D:/Windows Kits/10/include/10.0.26100.0/shared;D:/Windows Kits/10/include/10.0.26100.0/um;D:/Windows Kits/10/include/10.0.26100.0/winrt;D:/Windows Kits/10/include/10.0.26100.0/cppwinrt",
+        "LIB": "D:/Tools/visual_studio_ide/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/lib/x64;D:/Windows Kits/10/lib/10.0.26100.0/ucrt/x64;D:/Windows Kits/10/lib/10.0.26100.0/um/x64",
+        "LIBPATH": "D:/Tools/visual_studio_ide/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/lib/x64;D:/Windows Kits/10/lib/10.0.26100.0/ucrt/x64;D:/Windows Kits/10/lib/10.0.26100.0/um/x64"
+    }
+}
