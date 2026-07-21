@@ -1,5 +1,3 @@
-#include "client_http.hpp"
-#include "server_http.hpp"
 #include <future>
 
 // Added for the json-example
@@ -15,6 +13,8 @@
 #ifdef HAVE_OPENSSL
 #include "crypto.hpp"
 #endif
+#include "client_http.hpp"
+#include "server_http.hpp"
 
 using namespace std;
 // Added for the json-example:

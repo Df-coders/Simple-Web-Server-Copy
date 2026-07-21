@@ -1,5 +1,3 @@
-#include "client_https.hpp"
-#include "server_https.hpp"
 #include <future>
 
 // Added for the json-example
@@ -8,11 +6,13 @@
 #include <boost/property_tree/ptree.hpp>
 
 // Added for the default_resource example
-#include "crypto.hpp"
 #include <algorithm>
 #include <boost/filesystem.hpp>
 #include <fstream>
 #include <vector>
+#include "crypto.hpp"
+#include "client_https.hpp"
+#include "server_https.hpp"
 
 using namespace std;
 // Added for the json-example:

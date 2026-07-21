@@ -41,6 +41,7 @@ target_include_directories(
 find_package(Threads REQUIRED)
 target_link_libraries(simple-web-server INTERFACE Threads::Threads)
 
+# 项目代码按 /W4（严格警告）编译，但 Boost/Asio 等第三方头文件中的警告完全被抑制。
 if(MSVC)
     target_compile_options(simple-web-server INTERFACE
         /external:anglebrackets
@@ -89,40 +90,6 @@ endif()
 if(OPENSSL_FOUND)
     target_compile_definitions(simple-web-server INTERFACE HAVE_OPENSSL)
     target_link_libraries(simple-web-server INTERFACE OpenSSL::SSL OpenSSL::Crypto)
-endif()
-
-# ----------------------------------------
-# Examples (only in main project)
-# ----------------------------------------
-if(SIMPLE_WEB_SERVER_IS_MAIN_PROJECT)
-    # 不再污染全局 compile options
-    set(EXAMPLE_CXX_FLAGS
-        $<$<CXX_COMPILER_ID:MSVC>:/W1 /utf-8 /Zi /Od /WX->
-        $<$<NOT:$<CXX_COMPILER_ID:MSVC>>:-Wall -Wextra>
-    )
-
-    set(EXAMPLE_DEFINES
-        $<$<CXX_COMPILER_ID:MSVC>:_UNICODE UNICODE>
-    )
-
-    function(add_simple_example name)
-        add_executable(${name} ${ARGN})
-        target_link_libraries(${name} PRIVATE simple-web-server)
-        target_compile_options(${name} PRIVATE ${EXAMPLE_CXX_FLAGS})
-        target_compile_definitions(${name} PRIVATE ${EXAMPLE_DEFINES})
-        set_target_properties(${name} PROPERTIES
-            CXX_STANDARD 17
-            CXX_STANDARD_REQUIRED ON
-            VS_DEBUGGER_WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}"
-            DEBUG_POSTFIX d
-        )
-    endfunction()
-
-    add_simple_example(http_examples http_examples.cpp)
-
-    if(OPENSSL_FOUND)
-        add_simple_example(https_examples https_examples.cpp)
-    endif()
 endif()
 
 # ----------------------------------------
